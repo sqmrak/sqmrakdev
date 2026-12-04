@@ -17,9 +17,9 @@
       "file": "Exteria-v2.2.0-stable.deb",
       "sha256": "8608f7bc75b906bdd1fc192b3cf3a935acf297fff26295ed84bf9757504e1a8f"
     },
-    "com.sqmrak.exteria/3.3.0-stable": {
-      "file": "exteria_3.3.0-stable.deb",
-      "sha256": "09bde3cea9feb4bc32697f67f3dfc737a2ddd435e39324e858551d12e44c4301"
+    "com.sqmrak.exteria/3.2.0-stable": {
+      "file": "exteria_3.2.0-stable.deb",
+      "sha256": "c3e9fb6a2e47480997eed1a3ba4f2c66afd26b67493e0b3230523a538f13e260"
     },
     "com.sqmrak.rewind/1.3.0-stable": {
       "file": "rewind_1.3.0-stable.deb",
