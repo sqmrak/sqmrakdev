@@ -25,13 +25,13 @@
       "file": "shapka_1.0.0-stable.deb",
       "sha256": "eeaed03852381592c2aa04c3c19d3a3095a7ac4afc42ccbdd542ab0759a60df9"
     },
-    "com.sqmrak.yozora.armv7/2.1.0-stable": {
-      "file": "yozora-v2.1.0-stable-armv7.deb",
-      "sha256": "8b2b4bc8175dffe086666872240bd461624cdbfe1354346afe1520329e443e35"
+    "com.sqmrak.yozora.armv7/2.2.0-stable": {
+      "file": "yozora-v2.2.0-stable-armv7.deb",
+      "sha256": "09b5aceb4941df94d76f3ca73b4519f7117b522d195f6c0679271df13dee74d3"
     },
-    "com.sqmrak.yozora/2.1.0-stable": {
-      "file": "yozora-v2.1.0-stable-arm64.deb",
-      "sha256": "bcc2e99d843de199f924da701db9397a02d239a3ca65ab46661fe34a1a5ef52f"
+    "com.sqmrak.yozora/2.2.0-stable": {
+      "file": "yozora-v2.2.0-stable-arm64.deb",
+      "sha256": "25bb7f57bd5c6de98ce2157abb971fec000b2b5fbe883c72e4353f3c1837d8e2"
     },
     "ru.sqmrak.weeabu/1.0.0-stable": {
       "file": "weeabu-v1.0.0-stable.deb",
