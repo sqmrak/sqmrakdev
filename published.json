@@ -13,6 +13,10 @@
       "file": "shiro-v1.3.0-stable.deb",
       "sha256": "789fdb3585958f5e113f00afa5b3533e28ddcbd3e7f53467173a1dfce8dd7a29"
     },
+    "com.sqmrak.exteria/2.2.0-stable": {
+      "file": "Exteria-v2.2.0-stable.deb",
+      "sha256": "8608f7bc75b906bdd1fc192b3cf3a935acf297fff26295ed84bf9757504e1a8f"
+    },
     "com.sqmrak.exteria/3.3.0-stable": {
       "file": "exteria_3.3.0-stable.deb",
       "sha256": "09bde3cea9feb4bc32697f67f3dfc737a2ddd435e39324e858551d12e44c4301"
