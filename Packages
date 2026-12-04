@@ -1,0 +1,232 @@
+Package: com.byebyedpi.daemon
+Version: 1.4.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/byebyedpi-v1.4.0-stable.deb
+Size: 9750088
+MD5sum: cbe63e75ca0dbd4dff0aca5623c412d7
+SHA1: cc6d9c35974a2cbd0faa08c6aa72f440ecc7845a
+SHA256: 6edb50b45492df982650bd358c8d0318a81f57401265dee2af650e1e633cf241
+Section: Networking
+Priority: optional
+Description: byebyedpi client for iOS 5+
+Author: sqmrak
+Name: ByeByeDPI
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.byebyedpi.daemon/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.byebyedpi.daemon/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.byebyedpi.daemon/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.senko.daemon
+Version: 4.5.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 4.3)
+Filename: debs/senko-v4.5.0-stable.deb
+Size: 28572828
+MD5sum: 8ab80cacb93ac65f5bd6c123d7562c25
+SHA1: d8d54ede4d771fb738285ec62ed3b767ad8a4d3c
+SHA256: 93bb4236ec68ab221536e2b2f56683505c591a9162271d0a47708b4f06c15d49
+Section: Networking
+Priority: optional
+Description: vless/amnezia client for iOS 4.3+
+Author: sqmrak
+Name: Senko
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.senko.daemon/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.senko.daemon/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.senko.daemon/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.shiro.daemon
+Version: 1.3.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0), firmware (<< 12.0) | ellekit
+Filename: debs/shiro-v1.3.0-stable.deb
+Size: 8009562
+MD5sum: eb7e94fd527b3d985d9b6f3e1c10a5ce
+SHA1: 7a8116b7bfeef1b82205b824d561917a77995513
+SHA256: 789fdb3585958f5e113f00afa5b3533e28ddcbd3e7f53467173a1dfce8dd7a29
+Section: Networking
+Priority: optional
+Description: cloudflare warp client for iOS 5+
+Author: sqmrak
+Name: Shiro
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.shiro.daemon/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.shiro.daemon/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.shiro.daemon/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.exteria
+Version: 2.2.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/Exteria-v2.2.0-stable.deb
+Size: 52300810
+MD5sum: d83d92901ce18d191146357c0e858aca
+SHA1: fc8cf9c41e5f9da0e1f901afb538a1edeb2d47a2
+SHA256: 8608f7bc75b906bdd1fc192b3cf3a935acf297fff26295ed84bf9757504e1a8f
+Section: Messaging
+Priority: optional
+Description: native telegram client for iOS 5+
+Author: sqmrak
+License: GPL-3.0-only
+Name: Exteria
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.exteria
+Version: 3.2.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/exteria_3.2.0-stable.deb
+Size: 50129340
+MD5sum: a1267ea7bc6af015a474272b81a89735
+SHA1: 260cc6631de56ed38f5a8c248302428531a55b99
+SHA256: c3e9fb6a2e47480997eed1a3ba4f2c66afd26b67493e0b3230523a538f13e260
+Section: Messaging
+Priority: optional
+Description: native telegram client for iOS 5+
+Author: sqmrak
+License: GPL-3.0-only
+Name: Exteria
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.exteria
+Version: 3.4.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/Exteria-v3.4.0-stable.deb
+Size: 52300816
+MD5sum: 6edcd7583275a741b4d7c69c1d9235c5
+SHA1: 5e3725981b8ffa170e141dae5db25419939a91f2
+SHA256: 2b3894e48b374c77892008036f2ae22e1b118b842076b9ec34ec2f7834e04901
+Section: Messaging
+Priority: optional
+Description: native telegram client for iOS 5+
+Author: sqmrak
+License: GPL-3.0-only
+Name: Exteria
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.rewind
+Version: 1.3.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Conflicts: com.sqmrak.tunetube
+Replaces: com.sqmrak.tunetube
+Provides: com.sqmrak.tunetube
+Filename: debs/rewind_1.3.0-stable.deb
+Size: 6866688
+MD5sum: f6486e83e5cd547662b61e5c08f54718
+SHA1: 7fe70e665279b0f6756b873937d9769533b75bc4
+SHA256: fe304d48ee46e8584a1a7ce4ec71e9b500d65ea4c59f68a437b120f4cc8c5db8
+Section: Multimedia
+Priority: optional
+Description: youtube music client for iOS 5+
+Author: sqmrak
+License: GPL-2.0-only
+Name: Rewind
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.rewind/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.rewind/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.rewind/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.shapka
+Version: 1.0.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/shapka_1.0.0-stable.deb
+Size: 11502966
+MD5sum: 4a1c253ac7007acc4c9c7e1f035c4efb
+SHA1: fed64d926c102e3b07d57d2137f6d2d4b7c9affa
+SHA256: eeaed03852381592c2aa04c3c19d3a3095a7ac4afc42ccbdd542ab0759a60df9
+Section: Social
+Priority: optional
+Description: 4pda forum client for iOS 5+
+Author: sqmrak
+Name: Shapka
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.shapka/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.shapka/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.shapka/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.yozora
+Version: 2.2.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 7.0)
+Conflicts: com.sqmrak.yozora.armv7
+Replaces: com.sqmrak.yozora.armv7
+Filename: debs/yozora-v2.2.0-stable-arm64.deb
+Size: 71886702
+MD5sum: d093cbd047b391fe0c113f240e751c5a
+SHA1: 2b40e0fc15009e4235dfefd04343890f4ba5b80a
+SHA256: 25bb7f57bd5c6de98ce2157abb971fec000b2b5fbe883c72e4353f3c1837d8e2
+Section: Networking
+Priority: optional
+Description: webkit port for 64-bit devices, iOS 7+
+Author: sqmrak
+License: GPL-3.0-only
+Name: Yozora (arm64)
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: com.sqmrak.yozora.armv7
+Version: 2.2.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Conflicts: com.sqmrak.yozora
+Replaces: com.sqmrak.yozora
+Filename: debs/yozora-v2.2.0-stable-armv7.deb
+Size: 67403066
+MD5sum: ed4b5d3c17b2050ee9eb77bacc1c036b
+SHA1: 95b52555397e4fc5b449ee7b3309a2363975dd7e
+SHA256: 09b5aceb4941df94d76f3ca73b4519f7117b522d195f6c0679271df13dee74d3
+Section: Networking
+Priority: optional
+Description: webkit port for 32-bit devices, iOS 5-10
+Author: sqmrak
+License: GPL-3.0-only
+Name: Yozora (armv7)
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora.armv7/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora.armv7/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora.armv7/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
+Package: ru.sqmrak.weeabu
+Version: 1.0.0-stable
+Architecture: iphoneos-arm
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/weeabu-v1.0.0-stable.deb
+Size: 10097442
+MD5sum: 850cecba84c69572142831ec03e26440
+SHA1: 1ec0f8b15faf9d44babbde9f63f5e59f69217d7f
+SHA256: eb7dbcdedf729c46ec2f90f49b027d67bca9f7cbfe4b759ae37fa46fb80e1388
+Section: Social
+Priority: optional
+Description: pikabu client for iOS 5+
+Author: sqmrak
+Name: Weeabu
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/ru.sqmrak.weeabu/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/ru.sqmrak.weeabu/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/ru.sqmrak.weeabu/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
