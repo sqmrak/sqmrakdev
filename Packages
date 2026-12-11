@@ -166,17 +166,17 @@ Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.shapka/icon.png
 Homepage: https://sqmrak.github.io/sqmrakdev/
 
 Package: com.sqmrak.yozora
-Version: 2.2.0-stable
+Version: 2.3.0-stable
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 7.0)
 Conflicts: com.sqmrak.yozora.armv7
 Replaces: com.sqmrak.yozora.armv7
-Filename: debs/yozora-v2.2.0-stable-arm64.deb
-Size: 71886702
-MD5sum: d093cbd047b391fe0c113f240e751c5a
-SHA1: 2b40e0fc15009e4235dfefd04343890f4ba5b80a
-SHA256: 25bb7f57bd5c6de98ce2157abb971fec000b2b5fbe883c72e4353f3c1837d8e2
+Filename: debs/yozora-v2.3.0-stable-arm64.deb
+Size: 64715974
+MD5sum: a5c4edc58b9e56ad3b074d8b927e104e
+SHA1: f79e077b850fdb7637306381e4569f3401606de0
+SHA256: 774e1f4ebb3dc10266dd3a31f42583674eaa8b7aaf32a8f01aa1ef3bfa789def
 Section: Networking
 Priority: optional
 Description: webkit port for 64-bit devices, iOS 7+
@@ -189,17 +189,17 @@ Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora/icon.png
 Homepage: https://sqmrak.github.io/sqmrakdev/
 
 Package: com.sqmrak.yozora.armv7
-Version: 2.2.0-stable
+Version: 2.3.0-stable
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Conflicts: com.sqmrak.yozora
 Replaces: com.sqmrak.yozora
-Filename: debs/yozora-v2.2.0-stable-armv7.deb
-Size: 67403066
-MD5sum: ed4b5d3c17b2050ee9eb77bacc1c036b
-SHA1: 95b52555397e4fc5b449ee7b3309a2363975dd7e
-SHA256: 09b5aceb4941df94d76f3ca73b4519f7117b522d195f6c0679271df13dee74d3
+Filename: debs/yozora-v2.3.0-stable-armv7.deb
+Size: 60233444
+MD5sum: 9da28818cfb84a3f1df8f8552da64cb2
+SHA1: 899d868bb9cc482af991e97a1ec5b347d5d864c8
+SHA256: d5dd5d2726e7bf8160806c123feb6d779e0af133514c515ba53ecf7ddc7c0743
 Section: Networking
 Priority: optional
 Description: webkit port for 32-bit devices, iOS 5-10
