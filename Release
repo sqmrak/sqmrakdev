@@ -7,16 +7,16 @@ Architectures: iphoneos-arm iphoneos-arm64 all
 Components: main
 Description: just another shitty repo :D
 Maintainer: sqmrak
-Date: Fri, 11 Dec 2026 14:13:31 UTC
+Date: Sat, 12 Dec 2026 16:54:22 UTC
 MD5Sum:
- 661bda59f799ff3278c5d5f5d53c5aa2 8548 Packages
- 61aefbb8e0884a3884fb2e939e9c6d3f 2016 Packages.gz
- 99a314d1e5f03a623308ebbf1fe98ea9 2125 Packages.bz2
- 8b037a7f9a01f2709a6f3dae5f2fddb6 1968 Packages.xz
- 502676ac0b0bef6a92bab8767abda175 1900 Packages.zst
+ 0f45de3db207e3a16c23913dfeaa153b 8548 Packages
+ e4ef842665d32159b4a665626c5c6f6f 2016 Packages.gz
+ 93d0965e308d3dc2fd50f0011eedd251 2116 Packages.bz2
+ d3c25379b12344cd1f05d613b4a459bc 1972 Packages.xz
+ 0998f29cd3089ef79eb2ec42b06ffad7 1910 Packages.zst
 SHA256:
- 6989dbe56b81447a3d10cf4562fc06e23e4d1baed8acbdccb3c5e3c397b790c4 8548 Packages
- dbbb2257396c753fcd1a7098e6ff3c44f7b2e060f8170d062f8a491d423ea69e 2016 Packages.gz
- 95891b5194a9f000c40cdf7ea02847d7afd9f5f16b87c2eb41339d626a4a5eff 2125 Packages.bz2
- ba71539938fead57bea9bfb2e35a028f3694b086c85a6a3238218e91d593c19f 1968 Packages.xz
- f5b0674eaac1f9f50488f27e45724f005772f5d0694f43c585184b1b3f041b38 1900 Packages.zst
+ 400c2443e093157a0991fe67a7a24e87b9dfe9f29726bb04192dbc18632a3df8 8548 Packages
+ 67365c992dc842464b6be35401301fc48cbe143fbe21e4004a68060264c312e4 2016 Packages.gz
+ dbec373f7d70e9b9ce88f0c4553e17c1ad52a714efff70eba050783933bedb90 2116 Packages.bz2
+ c101b83d072c427c6e7cc86eb628a919c92749c7eaf8718e3620e289139b3abd 1972 Packages.xz
+ ce9b26042b8b30b6ef89d6b3db054d0f107f3bb68c062ae3a22d509258350ee9 1910 Packages.zst

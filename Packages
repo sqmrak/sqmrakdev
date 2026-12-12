@@ -101,15 +101,15 @@ Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.exteria/icon.png
 Homepage: https://sqmrak.github.io/sqmrakdev/
 
 Package: com.sqmrak.exteria
-Version: 3.4.0-stable
+Version: 3.5.0-stable
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0)
-Filename: debs/Exteria-v3.4.0-stable.deb
-Size: 52300816
-MD5sum: 6edcd7583275a741b4d7c69c1d9235c5
-SHA1: 5e3725981b8ffa170e141dae5db25419939a91f2
-SHA256: 2b3894e48b374c77892008036f2ae22e1b118b842076b9ec34ec2f7834e04901
+Filename: debs/Exteria-v3.5.0-stable.deb
+Size: 54152000
+MD5sum: 70d378b22e03945f7b22db2efbb5ca70
+SHA1: a8f88a2b1992e1ca2f18ca261d83d011dfebf0aa
+SHA256: 447399a2ec32a234e8af3b9564239294629ff55acbdc6453f3fcd2baba23e680
 Section: Messaging
 Priority: optional
 Description: native telegram client for iOS 5+
