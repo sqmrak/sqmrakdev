@@ -9,9 +9,9 @@
       "file": "senko-v4.5.0-stable.deb",
       "sha256": "93bb4236ec68ab221536e2b2f56683505c591a9162271d0a47708b4f06c15d49"
     },
-    "com.shiro.daemon/1.3.0-stable": {
-      "file": "shiro-v1.3.0-stable.deb",
-      "sha256": "789fdb3585958f5e113f00afa5b3533e28ddcbd3e7f53467173a1dfce8dd7a29"
+    "com.shiro.daemon/1.4.0-stable": {
+      "file": "Shiro-v1.4.0-stable.deb",
+      "sha256": "cb5e4c402c7b41567fd7f064f6ac82adbbdd7a0ad533594652da6a7cd0c39074"
     },
     "com.sqmrak.exteria/2.2.0-stable": {
       "file": "Exteria-v2.2.0-stable.deb",
