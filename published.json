@@ -29,6 +29,10 @@
       "file": "rewind_1.3.0-stable.deb",
       "sha256": "fe304d48ee46e8584a1a7ce4ec71e9b500d65ea4c59f68a437b120f4cc8c5db8"
     },
+    "com.sqmrak.rewind/1.4.0-stable": {
+      "file": "Rewind-v1.4.0-stable.deb",
+      "sha256": "42c4f3267877aaa75289d8a362259068532e1fa2b16ad565013a939f1008b1ef"
+    },
     "com.sqmrak.shapka/1.0.0-stable": {
       "file": "shapka_1.0.0-stable.deb",
       "sha256": "eeaed03852381592c2aa04c3c19d3a3095a7ac4afc42ccbdd542ab0759a60df9"
