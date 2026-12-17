@@ -45,9 +45,17 @@
       "file": "yozora-v2.3.0-stable-armv7.deb",
       "sha256": "d5dd5d2726e7bf8160806c123feb6d779e0af133514c515ba53ecf7ddc7c0743"
     },
+    "com.sqmrak.yozora.armv7/2.4.0-stable": {
+      "file": "yozora-v2.4.0-stable-armv7.deb",
+      "sha256": "5cc143529a43c0cee0ccf9bad70edbf05bb94610e3ed149ec9c6b59d67153525"
+    },
     "com.sqmrak.yozora/2.3.0-stable": {
       "file": "yozora-v2.3.0-stable-arm64.deb",
       "sha256": "774e1f4ebb3dc10266dd3a31f42583674eaa8b7aaf32a8f01aa1ef3bfa789def"
+    },
+    "com.sqmrak.yozora/2.4.0-stable": {
+      "file": "yozora-v2.4.0-stable-arm64.deb",
+      "sha256": "9aa678959afbbf8c1aed99a7d3e1c634e40c7a3bd5780c489fbf69fa440b709c"
     },
     "ru.sqmrak.weeabu/1.0.0-stable": {
       "file": "weeabu-v1.0.0-stable.deb",
