@@ -38,8 +38,8 @@
       "sha256": "48394bd6c713aa6282fd3248fe42109aef825f4f574313f3f0595743d5942f6e"
     },
     "com.sqmrak.exteria/3.8.0-stable": {
-      "file": "Exteria-v3.8.0-stable.deb",
-      "sha256": "5f7d119208560bf7d48c375ac742aa73c5303ac5dd281cf0059f7c31bc71f4b2"
+      "file": "Exteria-v3.8.0-stable-c7c1997fe598.deb",
+      "sha256": "c7c1997fe598b82116261d3d4d067009f3b124f308a83208a6da3755521dc3c2"
     },
     "com.sqmrak.rewind/1.3.0-stable": {
       "file": "rewind_1.3.0-stable.deb",
