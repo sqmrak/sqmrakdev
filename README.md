@@ -8,6 +8,7 @@ cydia, sileo and zebra all read it. the page has buttons for each of them.
 
 ## packages
 
+- overtone: native soundcloud client for iOS 5+
 - shiro: cloudflare warp for the whole device. ios 5+, armv7, arm64 and arm64e
 - senko: vless, hysteria2 and amneziawg for the whole device. ios 4.3+, armv7 and arm64.
 - byebyedpi: dpi bypass and telegram for the whole device. ios 5+, armv7 and arm64
