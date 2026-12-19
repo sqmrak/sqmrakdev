@@ -1,0 +1,22 @@
+Origin: sqmrakdev
+Label: sqmrakdev
+Suite: stable
+Version: 1.0
+Codename: stable
+Architectures: iphoneos-arm iphoneos-arm64 all
+Components: main
+Description: just another shitty repo :D
+Maintainer: sqmrak
+Date: Sat, 19 Dec 2026 14:55:39 UTC
+MD5Sum:
+ 382999b418faabacd07ff6a8d8eb9202 16650 Packages
+ 8f8aeed4dda40352f470a0f7c8480669 3143 Packages.gz
+ 1ded91be4a8bc4483789998633e9bd8f 3166 Packages.bz2
+ 3742658311c71bf32ea80fce9d0003b1 2936 Packages.xz
+ b66889c4ea53274a37b56596ce453d8b 2850 Packages.zst
+SHA256:
+ 3a761a3271804388b4200ea7d2cc8d958a65a93490a5fcffd8aa33578aa696b7 16650 Packages
+ fd95a2e02258164c79f890788ca3717a15c55fcfb80321d119d4dedc5e6449e0 3143 Packages.gz
+ c1ecd12ef5ace8154c31c607881ddbce0aef6b609efaf6d1b9a104b563493c7f 3166 Packages.bz2
+ 21524a954c8089c5d5205c6803458b002c59c26548290eed01af18823feb8501 2936 Packages.xz
+ dd1881ca44bd9a3db60c9dc4ae70c68d52a5829687d35cdc5fb3ac471d1fe38a 2850 Packages.zst
