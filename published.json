@@ -41,6 +41,10 @@
       "file": "Exteria-v3.8.0-stable-c7c1997fe598.deb",
       "sha256": "c7c1997fe598b82116261d3d4d067009f3b124f308a83208a6da3755521dc3c2"
     },
+    "com.sqmrak.exteria/3.9.0-stable": {
+      "file": "Exteria-v3.9.0-stable.deb",
+      "sha256": "990452a838f821f36617dd7015c9122b557b3baff18d82b59f20664c88ebd591"
+    },
     "com.sqmrak.overtone/1.0.0-stable": {
       "file": "Overtone-v1.0.0-stable.deb",
       "sha256": "3709a94779fb72c73eed3d8ffc14d74f7fa50cd3c222ba5df20b23703a1d7c73"
