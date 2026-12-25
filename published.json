@@ -57,9 +57,9 @@
       "file": "Rewind-v1.4.0-stable.deb",
       "sha256": "42c4f3267877aaa75289d8a362259068532e1fa2b16ad565013a939f1008b1ef"
     },
-    "com.sqmrak.shapka/1.0.0-stable": {
-      "file": "shapka_1.0.0-stable.deb",
-      "sha256": "eeaed03852381592c2aa04c3c19d3a3095a7ac4afc42ccbdd542ab0759a60df9"
+    "com.sqmrak.shapka/1.1.0-stable": {
+      "file": "shapka_1.1.0-stable.deb",
+      "sha256": "71291e2cdde5744515acd1d5ec17ce431d48b94afc6e29aa4a292192e34f9115"
     },
     "com.sqmrak.yozora.armv7/2.3.0-stable": {
       "file": "yozora-v2.3.0-stable-armv7.deb",
@@ -85,9 +85,9 @@
       "file": "Yozora-v2.5.0-stable-arm64.deb",
       "sha256": "80cbee5c2925f581b905708562e203e059b6beef17afbcc4966e92e03b1213f1"
     },
-    "ru.sqmrak.weeabu/1.0.0-stable": {
-      "file": "weeabu-v1.0.0-stable.deb",
-      "sha256": "eb7dbcdedf729c46ec2f90f49b027d67bca9f7cbfe4b759ae37fa46fb80e1388"
+    "ru.sqmrak.weeabu/1.1.0-stable": {
+      "file": "weeabu-v1.1.0-stable.deb",
+      "sha256": "f068ec013ef974fa5841b03dcd3e3037c12b0e62303d8bb3ee1f2eba13cd446f"
     }
   }
 }
