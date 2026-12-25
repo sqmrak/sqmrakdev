@@ -295,15 +295,15 @@ Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.rewind/icon.png
 Homepage: https://sqmrak.github.io/sqmrakdev/
 
 Package: com.sqmrak.shapka
-Version: 1.0.0-stable
+Version: 1.1.0-stable
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0)
-Filename: debs/shapka_1.0.0-stable.deb
-Size: 11502966
-MD5sum: 4a1c253ac7007acc4c9c7e1f035c4efb
-SHA1: fed64d926c102e3b07d57d2137f6d2d4b7c9affa
-SHA256: eeaed03852381592c2aa04c3c19d3a3095a7ac4afc42ccbdd542ab0759a60df9
+Filename: debs/shapka_1.1.0-stable.deb
+Size: 11916582
+MD5sum: ddc826e1752ea80fd1709d42895e5bc7
+SHA1: 223df7ac48d128a2a64bafbcff244be1b4f5d6ba
+SHA256: 71291e2cdde5744515acd1d5ec17ce431d48b94afc6e29aa4a292192e34f9115
 Section: Social
 Priority: optional
 Description: 4pda forum client for iOS 5+
@@ -453,15 +453,15 @@ Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora.armv7/icon
 Homepage: https://sqmrak.github.io/sqmrakdev/
 
 Package: ru.sqmrak.weeabu
-Version: 1.0.0-stable
+Version: 1.1.0-stable
 Architecture: iphoneos-arm
 Maintainer: sqmrak
 Depends: firmware (>= 5.0)
-Filename: debs/weeabu-v1.0.0-stable.deb
-Size: 10097442
-MD5sum: 850cecba84c69572142831ec03e26440
-SHA1: 1ec0f8b15faf9d44babbde9f63f5e59f69217d7f
-SHA256: eb7dbcdedf729c46ec2f90f49b027d67bca9f7cbfe4b759ae37fa46fb80e1388
+Filename: debs/weeabu-v1.1.0-stable.deb
+Size: 10112970
+MD5sum: d6778792e3dac411847cbf9f9b5d0122
+SHA1: a53f77d4edc3085b2e3c4d6cb2b2491825e52d64
+SHA256: f068ec013ef974fa5841b03dcd3e3037c12b0e62303d8bb3ee1f2eba13cd446f
 Section: Social
 Priority: optional
 Description: pikabu client for iOS 5+
