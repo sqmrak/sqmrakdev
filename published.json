@@ -61,6 +61,14 @@
       "file": "shapka_1.1.0-stable.deb",
       "sha256": "71291e2cdde5744515acd1d5ec17ce431d48b94afc6e29aa4a292192e34f9115"
     },
+    "com.sqmrak.yoko.armv7/1.0.0-stable": {
+      "file": "Yoko-v1.0.0-stable-armv7.deb",
+      "sha256": "5c693e192bcb6c44db04953f18ad44730343eedfed19631cc1043dff90bc7972"
+    },
+    "com.sqmrak.yoko/1.0.0-stable": {
+      "file": "Yoko-v1.0.0-stable-arm64.deb",
+      "sha256": "a41646c37ac53b79b4b69c80508ebe8efa9e9441d232d93b84c4ab2e9ada3898"
+    },
     "com.sqmrak.yozora.armv7/2.3.0-stable": {
       "file": "yozora-v2.3.0-stable-armv7.deb",
       "sha256": "d5dd5d2726e7bf8160806c123feb6d779e0af133514c515ba53ecf7ddc7c0743"
