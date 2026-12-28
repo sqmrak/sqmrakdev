@@ -9,9 +9,9 @@
       "file": "senko-v4.5.0-stable.deb",
       "sha256": "93bb4236ec68ab221536e2b2f56683505c591a9162271d0a47708b4f06c15d49"
     },
-    "com.senko.daemon/4.7.0-stable": {
-      "file": "Senko-v4.7.0-stable.deb",
-      "sha256": "4caa11e6e760ae21cc5b36fee53525a364eca6e479fbc20083bda0993b7bafcd"
+    "com.senko.daemon/4.7.1-stable": {
+      "file": "Senko-v4.7.1-stable.deb",
+      "sha256": "d790eddef92abc03d1b2f5569826d83730580c8437ff2c911922e3c16783d889"
     },
     "com.shiro.daemon/1.4.0-stable": {
       "file": "Shiro-v1.4.0-stable.deb",
