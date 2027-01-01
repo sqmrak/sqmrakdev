@@ -89,6 +89,10 @@
       "file": "iKlassika-Extra-v1.0.0-stable.deb",
       "sha256": "2df49b33f1c165fdc8a527cc6a3b6030faf8b92341891f946a358caf0378fb9e"
     },
+    "ru.iklassika.extra/1.1.0-stable": {
+      "file": "iKlassika-Extra-v1.1.0-stable.deb",
+      "sha256": "db28157e345d03a1d8627e1487712dc3788613cae0ab04904cfb5d57cd647d82"
+    },
     "ru.sqmrak.weeabu/1.1.0-stable": {
       "file": "weeabu-v1.1.0-stable.deb",
       "sha256": "f068ec013ef974fa5841b03dcd3e3037c12b0e62303d8bb3ee1f2eba13cd446f"
