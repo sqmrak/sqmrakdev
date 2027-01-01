@@ -458,10 +458,10 @@ Architecture: iphoneos-arm
 Maintainer: sqmrak
 Depends: firmware (>= 5.0)
 Filename: debs/iKlassika-Extra-v1.0.0-stable.deb
-Size: 12012542
-MD5sum: fb1be23f6fa8e49c43cf78a1d11b43d3
-SHA1: 438f93675da223213357950f2215693f3a15e6ab
-SHA256: 148f5657b5acff387ad86d01e9f883326c363efd9d23d833932b87f42d00eb90
+Size: 12014972
+MD5sum: 01c62b8978b5a5bc8d5ad043ac2f4011
+SHA1: 95a37d5cfe00c18749e117c4e3e767fb12610c93
+SHA256: 2df49b33f1c165fdc8a527cc6a3b6030faf8b92341891f946a358caf0378fb9e
 Section: Applications
 Description: unofficial custom client iklassika.ru for ios 5+
 Author: sqmrak
