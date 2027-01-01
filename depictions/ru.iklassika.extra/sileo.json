@@ -21,7 +21,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0-stable"
+          "text": "1.1.0-stable"
         },
         {
           "class": "DepictionTableTextView",
