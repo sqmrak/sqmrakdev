@@ -452,6 +452,25 @@ SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora.
 Icon: https://sqmrak.github.io/sqmrakdev/depictions/com.sqmrak.yozora.armv7/icon.png
 Homepage: https://sqmrak.github.io/sqmrakdev/
 
+Package: ru.iklassika.extra
+Version: 1.0.0-stable
+Architecture: iphoneos-arm
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/iKlassika-Extra-v1.0.0-stable.deb
+Size: 12012542
+MD5sum: fb1be23f6fa8e49c43cf78a1d11b43d3
+SHA1: 438f93675da223213357950f2215693f3a15e6ab
+SHA256: 148f5657b5acff387ad86d01e9f883326c363efd9d23d833932b87f42d00eb90
+Section: Applications
+Description: unofficial custom client iklassika.ru for ios 5+
+Author: sqmrak
+Name: iKlassika
+Depiction: https://sqmrak.github.io/sqmrakdev/depictions/ru.iklassika.extra/
+SileoDepiction: https://sqmrak.github.io/sqmrakdev/depictions/ru.iklassika.extra/sileo.json
+Icon: https://sqmrak.github.io/sqmrakdev/depictions/ru.iklassika.extra/icon.png
+Homepage: https://sqmrak.github.io/sqmrakdev/
+
 Package: ru.sqmrak.weeabu
 Version: 1.1.0-stable
 Architecture: iphoneos-arm
