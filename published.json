@@ -85,6 +85,10 @@
       "file": "Yozora-v2.8.0-stable-arm64.deb",
       "sha256": "02137bd9394fb03ef7ef0a5761a18cd7b1a25705f4c7111987347c92faae3d9e"
     },
+    "ru.iklassika.extra/1.0.0-stable": {
+      "file": "iKlassika-Extra-v1.0.0-stable.deb",
+      "sha256": "148f5657b5acff387ad86d01e9f883326c363efd9d23d833932b87f42d00eb90"
+    },
     "ru.sqmrak.weeabu/1.1.0-stable": {
       "file": "weeabu-v1.1.0-stable.deb",
       "sha256": "f068ec013ef974fa5841b03dcd3e3037c12b0e62303d8bb3ee1f2eba13cd446f"
