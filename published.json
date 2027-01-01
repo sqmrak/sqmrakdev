@@ -65,9 +65,17 @@
       "file": "Yoko-v1.4.0-stable-armv7.deb",
       "sha256": "195954783c407a3e3208be1cd4a276d9d47f4466ab38980bbdf0c2c059c3f64a"
     },
+    "com.sqmrak.yoko.armv7/1.5.0-stable": {
+      "file": "Yoko-v1.5.0-stable-armv7.deb",
+      "sha256": "f0749dac77a2ce130f39a8ba65018f3975da924d8bf9747f8cff25599fd26ea5"
+    },
     "com.sqmrak.yoko/1.4.0-stable": {
       "file": "Yoko-v1.4.0-stable-arm64.deb",
       "sha256": "c0a75293262eb400f967c41acf1f8fbcedcf9ca8264087d08c7ba01e0751166e"
+    },
+    "com.sqmrak.yoko/1.5.0-stable": {
+      "file": "Yoko-v1.5.0-stable-arm64.deb",
+      "sha256": "1f1a104ecd42bc9e5f637b832c5dc4c3e0570bd0c975b8a75fed0d12761ba44c"
     },
     "com.sqmrak.yozora.armv7/2.8.0-stable": {
       "file": "Yozora-v2.8.0-stable-armv7.deb",
